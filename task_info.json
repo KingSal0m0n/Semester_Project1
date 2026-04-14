@@ -1,0 +1,18 @@
+{
+  "task_name": "Postural Records",
+  "repetition_number": null,
+  "metadata": {
+    "description": "Baseline Recordings without moving",
+    "expected_repetitions": 1,
+    "attempt_number": 1
+  },
+  "start_time": "2026-03-13T13:40:39.572662",
+  "start_timestamp": 15669.6926002,
+  "selected_lsl_streams": [
+    "Unity.LeftHand",
+    "Wireless_EMG"
+  ],
+  "selected_cameras": [
+    0
+  ]
+}
